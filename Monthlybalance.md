@@ -1,5 +1,5 @@
 # HTTP-метод **Monthlybalance**
-<адрес базы>/hs/MonthlyBalances/list?begin=20150101&end=20190101
+<адрес базы>/hs/MonthlyBalances/list?
 
 ***
 
